@@ -1,0 +1,5 @@
+[2026-11-22 04:41:51,781] 97 werkzeug - WARNING -  * Debugger is active!
+[2026-11-22 04:41:51,799] 97 werkzeug - INFO -  * Debugger PIN: 659-787-169
+[2026-11-22 04:41:58,860] 97 werkzeug - INFO - 127.0.0.1 - - [22/Nov/2026 04:41:58] "GET / HTTP/1.1" 200 -
+[2026-11-22 04:41:59,234] 97 werkzeug - INFO - 127.0.0.1 - - [22/Nov/2026 04:41:59] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2026-11-22 04:42:25,563] 97 werkzeug - INFO - 127.0.0.1 - - [22/Nov/2026 04:42:25] "POST /predictdata HTTP/1.1" 200 -
